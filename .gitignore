@@ -1,0 +1,20 @@
+# --- Angular / Node.js ---
+frontend/node_modules/
+frontend/dist/
+# Anticipated Angular build and test outputs; verify once the workspace is created.
+frontend/out-tsc/
+frontend/coverage/
+frontend/.angular/
+
+# --- Java / Maven (Spring Boot) ---
+backend/target/
+
+# --- Local environment files ---
+/.env
+
+# --- IDEs and editors ---
+.idea/
+.vscode/
+
+# --- OS / filesystem ---
+.DS_Store
